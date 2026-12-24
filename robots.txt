@@ -1,5 +1,13 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://sf-t3-1779642675702-205.maphoshirts.xyz/sitemap.xml
+
 Sitemap: https://mapo-marketing-zone.maphoshirts.xyz/sitemap.xml
 Sitemap: https://mapo-marketing-zone.maphoshirts.xyz/sitemap-pages.xml
